@@ -1,0 +1,25 @@
+# Binaries
+bin/
+.gotmp/
+.npm-cache/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+
+# Frontend
+web/node_modules/
+web/dist/
+web/src-tauri/target/
+
+# IDE
+.vscode/
+.idea/

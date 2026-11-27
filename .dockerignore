@@ -1,0 +1,6 @@
+bin/
+.gotmp/
+.npm-cache/
+web/node_modules/
+.env
+.git/

@@ -1,0 +1,5 @@
+DROP TABLE IF EXISTS contacts;
+DROP INDEX IF EXISTS idx_rooms_dm_key;
+ALTER TABLE rooms
+    DROP COLUMN IF EXISTS dm_key,
+    DROP COLUMN IF EXISTS is_dm;

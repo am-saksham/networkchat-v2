@@ -1,0 +1,15 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: networkchat-gateways
+    static_configs:
+      - targets:
+          - gateway-1:8080
+          - gateway-2:8080
+
+  - job_name: networkchat-api
+    static_configs:
+      - targets:
+          - api:9090
